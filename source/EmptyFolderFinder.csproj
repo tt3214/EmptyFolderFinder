@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>EmptyFolderFinder</AssemblyName>
+    <RootNamespace>EmptyFolderFinder</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Empty Folder Finder</Product>
+    <Description>Finds empty folders inside a folder you choose and moves the ones you select to the Recycle Bin.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+  </ItemGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>

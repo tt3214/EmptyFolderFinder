@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Empty Folder Finder">
+  <rect width="256" height="256" rx="56" fill="#A16207"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 84a14 14 0 0 1 14-14h42l22 26h76a14 14 0 0 1 14 14v70a14 14 0 0 1-14 14H58a14 14 0 0 1-14-14z"/>
+    <path d="M100 150h56"/>
+  </g>
+</svg>
